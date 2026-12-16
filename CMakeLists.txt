@@ -31,6 +31,7 @@ if(SDL2_FOUND)
         src/engine/PlatformSDL.cpp
         src/engine/AudioSystem.cpp
     )
+    set_target_properties(MiamiNightsPC PROPERTIES OUTPUT_NAME "MiamiNights")
     target_link_libraries(MiamiNightsPC PRIVATE miami_core)
     if(TARGET SDL2::SDL2)
         target_link_libraries(MiamiNightsPC PRIVATE SDL2::SDL2)

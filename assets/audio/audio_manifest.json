@@ -1,0 +1,1598 @@
+{
+  "strm_count": 73,
+  "swav_count": 127,
+  "seq_names": [
+    "SEQ_APARTMENT_LOOP",
+    "SEQ_AUTOMATICS_PARTY_LOOP",
+    "SEQ_STREETS",
+    "SEQ_BEACH",
+    "SEQ_LIBRARY",
+    "SEQ_MANSION",
+    "SEQ_MUSEUM",
+    "SEQ_POLICE_LOOP",
+    "SEQ_RESIDENCE_PARTY_LOOP",
+    "SEQ_RESTAURANT_LOOP",
+    "SEQ_DELANO_LOOP",
+    "SEQ_DELANO_BALCONY_LOOP",
+    "SEQ_ROOM_LOOP",
+    "SEQ_MANSION_ALTERNATE_LOOP",
+    "SEQ_JAIL_LOOP",
+    "SEQ_SPLASHSCREEN",
+    "SEQ_HOUSEFRONT_LOOP",
+    "SEQ_ADDACTION_RADIO"
+  ],
+  "bank_names": [
+    "BANK_AUTOMATICS_PARTY_LOOP",
+    "BANK_STREETS",
+    "BANK_BEACH",
+    "BANK_LIBRARY",
+    "BANK_MANSION",
+    "BANK_MUSEUM",
+    "BANK_POLICE_LOOP",
+    "BANK_RESIDENCE_PARTY_LOOP",
+    "BANK_RESTAURANT_LOOP",
+    "BANK_DELANO_LOOP",
+    "BANK_DELANO_BALCONY_LOOP",
+    "BANK_APARTMENT_LOOP",
+    "BANK_ROOM_LOOP",
+    "BANK_MANSION_ALTERNATE_LOOP",
+    "BANK_JAIL_LOOP",
+    "BANK_SPLASHSCREEN",
+    "BANK_HOUSEFRONT_LOOP",
+    "BANK_SFX_ADDACTION_RADIO"
+  ],
+  "wavearc_names": [
+    "template_shared_archive"
+  ],
+  "notes": "All 73 STRMs and 127 SWAVs decoded to PCM16 WAV. 18 SSEQ+SBNK sequences documented for future MIDI/SSEQ synthesizer.",
+  "strms": [
+    {
+      "index": 0,
+      "name": "sfx_reaction_angry_boy",
+      "file": "assets/audio/strm/sfx_reaction_angry_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 15347
+    },
+    {
+      "index": 1,
+      "name": "sfx_reaction_angry_girl",
+      "file": "assets/audio/strm/sfx_reaction_angry_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 13091
+    },
+    {
+      "index": 2,
+      "name": "sfx_reaction_disgusted_boy",
+      "file": "assets/audio/strm/sfx_reaction_disgusted_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 14121
+    },
+    {
+      "index": 3,
+      "name": "sfx_reaction_disgusted_girl",
+      "file": "assets/audio/strm/sfx_reaction_disgusted_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 13703
+    },
+    {
+      "index": 4,
+      "name": "sfx_reaction_drink",
+      "file": "assets/audio/strm/sfx_reaction_drink.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 22681
+    },
+    {
+      "index": 5,
+      "name": "sfx_reaction_eat_boy",
+      "file": "assets/audio/strm/sfx_reaction_eat_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 38187
+    },
+    {
+      "index": 6,
+      "name": "sfx_reaction_eat_girl",
+      "file": "assets/audio/strm/sfx_reaction_eat_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 36044
+    },
+    {
+      "index": 7,
+      "name": "sfx_reaction_happy_boy",
+      "file": "assets/audio/strm/sfx_reaction_happy_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 12144
+    },
+    {
+      "index": 8,
+      "name": "sfx_reaction_happy_gir",
+      "file": "assets/audio/strm/sfx_reaction_happy_gir.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 19201
+    },
+    {
+      "index": 9,
+      "name": "sfx_reaction_laugh_boy",
+      "file": "assets/audio/strm/sfx_reaction_laugh_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 14536
+    },
+    {
+      "index": 10,
+      "name": "sfx_reaction_laugh_girl",
+      "file": "assets/audio/strm/sfx_reaction_laugh_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 13196
+    },
+    {
+      "index": 11,
+      "name": "sfx_reaction_money",
+      "file": "assets/audio/strm/sfx_reaction_money.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 7684
+    },
+    {
+      "index": 12,
+      "name": "sfx_reaction_neutral_boy",
+      "file": "assets/audio/strm/sfx_reaction_neutral_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 7401
+    },
+    {
+      "index": 13,
+      "name": "sfx_reaction_neutral_girl",
+      "file": "assets/audio/strm/sfx_reaction_neutral_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 7282
+    },
+    {
+      "index": 14,
+      "name": "sfx_reaction_surprised_boy",
+      "file": "assets/audio/strm/sfx_reaction_surprised_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 17864
+    },
+    {
+      "index": 15,
+      "name": "sfx_reaction_surprised_girl",
+      "file": "assets/audio/strm/sfx_reaction_surprised_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 19793
+    },
+    {
+      "index": 16,
+      "name": "sfx_action_scare_boy",
+      "file": "assets/audio/strm/sfx_action_scare_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 22784
+    },
+    {
+      "index": 17,
+      "name": "sfx_action_scare_girl",
+      "file": "assets/audio/strm/sfx_action_scare_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 16002
+    },
+    {
+      "index": 18,
+      "name": "sfx_action_kiss_cheek",
+      "file": "assets/audio/strm/sfx_action_kiss_cheek.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 3946
+    },
+    {
+      "index": 19,
+      "name": "sfx_action_kiss_lips",
+      "file": "assets/audio/strm/sfx_action_kiss_lips.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 10936
+    },
+    {
+      "index": 20,
+      "name": "sfx_addaction_computer",
+      "file": "assets/audio/strm/sfx_addaction_computer.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 10886
+    },
+    {
+      "index": 21,
+      "name": "sfx_addaction_hair",
+      "file": "assets/audio/strm/sfx_addaction_hair.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 75553
+    },
+    {
+      "index": 22,
+      "name": "sfx_addaction_make_up_boy",
+      "file": "assets/audio/strm/sfx_addaction_make_up_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 21766
+    },
+    {
+      "index": 23,
+      "name": "sfx_addaction_make_up_girl",
+      "file": "assets/audio/strm/sfx_addaction_make_up_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 13242
+    },
+    {
+      "index": 24,
+      "name": "sfx_addaction_shower",
+      "file": "assets/audio/strm/sfx_addaction_shower.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 41323
+    },
+    {
+      "index": 25,
+      "name": "sfx_addaction_sleep_boy",
+      "file": "assets/audio/strm/sfx_addaction_sleep_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 42095
+    },
+    {
+      "index": 26,
+      "name": "sfx_addaction_sleep_girl",
+      "file": "assets/audio/strm/sfx_addaction_sleep_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 24639
+    },
+    {
+      "index": 27,
+      "name": "sfx_addaction_wash_hand_bassin",
+      "file": "assets/audio/strm/sfx_addaction_wash_hand_bassin.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 24968
+    },
+    {
+      "index": 28,
+      "name": "sfx_addaction_wc_flush",
+      "file": "assets/audio/strm/sfx_addaction_wc_flush.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 148600
+    },
+    {
+      "index": 29,
+      "name": "sfx_action_menu_back",
+      "file": "assets/audio/strm/sfx_action_menu_back.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 1746
+    },
+    {
+      "index": 30,
+      "name": "sfx_action_menu_browse",
+      "file": "assets/audio/strm/sfx_action_menu_browse.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 1699
+    },
+    {
+      "index": 31,
+      "name": "sfx_action_menu_confirm",
+      "file": "assets/audio/strm/sfx_action_menu_confirm.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 15698
+    },
+    {
+      "index": 32,
+      "name": "sfx_friendship_leveldown",
+      "file": "assets/audio/strm/sfx_friendship_leveldown.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 7315
+    },
+    {
+      "index": 33,
+      "name": "sfx_friendship_levelup",
+      "file": "assets/audio/strm/sfx_friendship_levelup.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 21925
+    },
+    {
+      "index": 34,
+      "name": "sfx_igm_indication",
+      "file": "assets/audio/strm/sfx_igm_indication.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 45534
+    },
+    {
+      "index": 35,
+      "name": "sfx_objective_completed",
+      "file": "assets/audio/strm/sfx_objective_completed.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 15951
+    },
+    {
+      "index": 36,
+      "name": "sfx_sms",
+      "file": "assets/audio/strm/sfx_sms.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 45654
+    },
+    {
+      "index": 37,
+      "name": "sfx_stats_down",
+      "file": "assets/audio/strm/sfx_stats_down.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 20162
+    },
+    {
+      "index": 38,
+      "name": "sfx_stats_down_critical",
+      "file": "assets/audio/strm/sfx_stats_down_critical.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 16482
+    },
+    {
+      "index": 39,
+      "name": "sfx_stats_up",
+      "file": "assets/audio/strm/sfx_stats_up.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 17742
+    },
+    {
+      "index": 40,
+      "name": "sfx_unlock_new_location",
+      "file": "assets/audio/strm/sfx_unlock_new_location.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 40674
+    },
+    {
+      "index": 41,
+      "name": "sfx_addaction_urinate",
+      "file": "assets/audio/strm/sfx_addaction_urinate.wav",
+      "encoding": 2,
+      "channels": 2,
+      "sample_rate": 47605,
+      "samples": 72966
+    },
+    {
+      "index": 42,
+      "name": "sfx_action_offer_gift",
+      "file": "assets/audio/strm/sfx_action_offer_gift.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 45681
+    },
+    {
+      "index": 43,
+      "name": "sfx_action_offer_number",
+      "file": "assets/audio/strm/sfx_action_offer_number.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 38361
+    },
+    {
+      "index": 44,
+      "name": "sfx_action_menu_open",
+      "file": "assets/audio/strm/sfx_action_menu_open.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 47605,
+      "samples": 4974
+    },
+    {
+      "index": 45,
+      "name": "sfx_automatics_party_ambiance",
+      "file": "assets/audio/strm/sfx_automatics_party_ambiance.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 211402
+    },
+    {
+      "index": 46,
+      "name": "sfx_beach_ambiance",
+      "file": "assets/audio/strm/sfx_beach_ambiance.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 192498
+    },
+    {
+      "index": 47,
+      "name": "sfx_restaurant_ambiance",
+      "file": "assets/audio/strm/sfx_restaurant_ambiance.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 748302
+    },
+    {
+      "index": 48,
+      "name": "sfx_streets_ambiance",
+      "file": "assets/audio/strm/sfx_streets_ambiance.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 678599
+    },
+    {
+      "index": 49,
+      "name": "sfx_washroom_ambiance",
+      "file": "assets/audio/strm/sfx_washroom_ambiance.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 16364,
+      "samples": 202598
+    },
+    {
+      "index": 50,
+      "name": "sfx_unlock_new_clothes",
+      "file": "assets/audio/strm/sfx_unlock_new_clothes.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 65049
+    },
+    {
+      "index": 51,
+      "name": "sfx_addaction_annoy",
+      "file": "assets/audio/strm/sfx_addaction_annoy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 17232
+    },
+    {
+      "index": 52,
+      "name": "sfx_addaction_barbeque",
+      "file": "assets/audio/strm/sfx_addaction_barbeque.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 24637
+    },
+    {
+      "index": 53,
+      "name": "sfx_addaction_buypill",
+      "file": "assets/audio/strm/sfx_addaction_buypill.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 44514
+    },
+    {
+      "index": 54,
+      "name": "sfx_addaction_checkmail",
+      "file": "assets/audio/strm/sfx_addaction_checkmail.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 25560
+    },
+    {
+      "index": 55,
+      "name": "sfx_addaction_coffee",
+      "file": "assets/audio/strm/sfx_addaction_coffee.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 38246
+    },
+    {
+      "index": 56,
+      "name": "sfx_addaction_dishes",
+      "file": "assets/audio/strm/sfx_addaction_dishes.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 218012
+    },
+    {
+      "index": 57,
+      "name": "sfx_addaction_newspaper",
+      "file": "assets/audio/strm/sfx_addaction_newspaper.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 103992
+    },
+    {
+      "index": 58,
+      "name": "sfx_addaction_pet",
+      "file": "assets/audio/strm/sfx_addaction_pet.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 13844
+    },
+    {
+      "index": 59,
+      "name": "sfx_addaction_reading",
+      "file": "assets/audio/strm/sfx_addaction_reading.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 54629
+    },
+    {
+      "index": 60,
+      "name": "sfx_addaction_search",
+      "file": "assets/audio/strm/sfx_addaction_search.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 62369
+    },
+    {
+      "index": 61,
+      "name": "sfx_addaction_admire_boy",
+      "file": "assets/audio/strm/sfx_addaction_admire_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 42714
+    },
+    {
+      "index": 62,
+      "name": "sfx_addaction_admire_girl",
+      "file": "assets/audio/strm/sfx_addaction_admire_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 36070
+    },
+    {
+      "index": 63,
+      "name": "sfx_addaction_tan_boy",
+      "file": "assets/audio/strm/sfx_addaction_tan_boy.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 19560
+    },
+    {
+      "index": 64,
+      "name": "sfx_addaction_telly",
+      "file": "assets/audio/strm/sfx_addaction_telly.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 11696
+    },
+    {
+      "index": 65,
+      "name": "sfx_addaction_tip",
+      "file": "assets/audio/strm/sfx_addaction_tip.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 26564
+    },
+    {
+      "index": 66,
+      "name": "sfx_crowd_indoor",
+      "file": "assets/audio/strm/sfx_crowd_indoor.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 686249
+    },
+    {
+      "index": 67,
+      "name": "sfx_crowd_outdoor",
+      "file": "assets/audio/strm/sfx_crowd_outdoor.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 611084
+    },
+    {
+      "index": 68,
+      "name": "sfx_muffled_crowd",
+      "file": "assets/audio/strm/sfx_muffled_crowd.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 619695
+    },
+    {
+      "index": 69,
+      "name": "sfx_police_ambiance",
+      "file": "assets/audio/strm/sfx_police_ambiance.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 672970
+    },
+    {
+      "index": 70,
+      "name": "sfx_housefront_ambiance",
+      "file": "assets/audio/strm/sfx_housefront_ambiance.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 229870
+    },
+    {
+      "index": 71,
+      "name": "sfx_addaction_tan_girl",
+      "file": "assets/audio/strm/sfx_addaction_tan_girl.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 26168
+    },
+    {
+      "index": 72,
+      "name": "sfx_congratulations",
+      "file": "assets/audio/strm/sfx_congratulations.wav",
+      "encoding": 2,
+      "channels": 1,
+      "sample_rate": 22767,
+      "samples": 130841
+    }
+  ],
+  "swavs": [
+    {
+      "index": 0,
+      "file": "assets/audio/sfx/swav_000.wav",
+      "encoding": 2,
+      "sample_rate": 22146,
+      "samples": 3488
+    },
+    {
+      "index": 1,
+      "file": "assets/audio/sfx/swav_001.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 1792
+    },
+    {
+      "index": 2,
+      "file": "assets/audio/sfx/swav_002.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3520
+    },
+    {
+      "index": 3,
+      "file": "assets/audio/sfx/swav_003.wav",
+      "encoding": 2,
+      "sample_rate": 16064,
+      "samples": 3528
+    },
+    {
+      "index": 4,
+      "file": "assets/audio/sfx/swav_004.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3584
+    },
+    {
+      "index": 5,
+      "file": "assets/audio/sfx/swav_005.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 7552
+    },
+    {
+      "index": 6,
+      "file": "assets/audio/sfx/swav_006.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 352
+    },
+    {
+      "index": 7,
+      "file": "assets/audio/sfx/swav_007.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2400
+    },
+    {
+      "index": 8,
+      "file": "assets/audio/sfx/swav_008.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 896
+    },
+    {
+      "index": 9,
+      "file": "assets/audio/sfx/swav_009.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 6304
+    },
+    {
+      "index": 10,
+      "file": "assets/audio/sfx/swav_010.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4288
+    },
+    {
+      "index": 11,
+      "file": "assets/audio/sfx/swav_011.wav",
+      "encoding": 2,
+      "sample_rate": 22198,
+      "samples": 5336
+    },
+    {
+      "index": 12,
+      "file": "assets/audio/sfx/swav_012.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3328
+    },
+    {
+      "index": 13,
+      "file": "assets/audio/sfx/swav_013.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 1728
+    },
+    {
+      "index": 14,
+      "file": "assets/audio/sfx/swav_014.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 6272
+    },
+    {
+      "index": 15,
+      "file": "assets/audio/sfx/swav_015.wav",
+      "encoding": 2,
+      "sample_rate": 44112,
+      "samples": 34192
+    },
+    {
+      "index": 16,
+      "file": "assets/audio/sfx/swav_016.wav",
+      "encoding": 2,
+      "sample_rate": 22071,
+      "samples": 6200
+    },
+    {
+      "index": 17,
+      "file": "assets/audio/sfx/swav_017.wav",
+      "encoding": 2,
+      "sample_rate": 44146,
+      "samples": 8608
+    },
+    {
+      "index": 18,
+      "file": "assets/audio/sfx/swav_018.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3936
+    },
+    {
+      "index": 19,
+      "file": "assets/audio/sfx/swav_019.wav",
+      "encoding": 2,
+      "sample_rate": 22128,
+      "samples": 13720
+    },
+    {
+      "index": 20,
+      "file": "assets/audio/sfx/swav_020.wav",
+      "encoding": 2,
+      "sample_rate": 11036,
+      "samples": 5592
+    },
+    {
+      "index": 21,
+      "file": "assets/audio/sfx/swav_021.wav",
+      "encoding": 2,
+      "sample_rate": 11089,
+      "samples": 3696
+    },
+    {
+      "index": 22,
+      "file": "assets/audio/sfx/swav_022.wav",
+      "encoding": 2,
+      "sample_rate": 11057,
+      "samples": 5272
+    },
+    {
+      "index": 23,
+      "file": "assets/audio/sfx/swav_023.wav",
+      "encoding": 2,
+      "sample_rate": 11115,
+      "samples": 3864
+    },
+    {
+      "index": 24,
+      "file": "assets/audio/sfx/swav_024.wav",
+      "encoding": 2,
+      "sample_rate": 11307,
+      "samples": 2488
+    },
+    {
+      "index": 25,
+      "file": "assets/audio/sfx/swav_025.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 11392
+    },
+    {
+      "index": 26,
+      "file": "assets/audio/sfx/swav_026.wav",
+      "encoding": 2,
+      "sample_rate": 32000,
+      "samples": 7688
+    },
+    {
+      "index": 27,
+      "file": "assets/audio/sfx/swav_027.wav",
+      "encoding": 2,
+      "sample_rate": 32000,
+      "samples": 6592
+    },
+    {
+      "index": 28,
+      "file": "assets/audio/sfx/swav_028.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 22184
+    },
+    {
+      "index": 29,
+      "file": "assets/audio/sfx/swav_029.wav",
+      "encoding": 2,
+      "sample_rate": 16050,
+      "samples": 6808
+    },
+    {
+      "index": 30,
+      "file": "assets/audio/sfx/swav_030.wav",
+      "encoding": 2,
+      "sample_rate": 24054,
+      "samples": 6408
+    },
+    {
+      "index": 31,
+      "file": "assets/audio/sfx/swav_031.wav",
+      "encoding": 2,
+      "sample_rate": 22572,
+      "samples": 7632
+    },
+    {
+      "index": 32,
+      "file": "assets/audio/sfx/swav_032.wav",
+      "encoding": 2,
+      "sample_rate": 22106,
+      "samples": 5104
+    },
+    {
+      "index": 33,
+      "file": "assets/audio/sfx/swav_033.wav",
+      "encoding": 2,
+      "sample_rate": 22079,
+      "samples": 2424
+    },
+    {
+      "index": 34,
+      "file": "assets/audio/sfx/swav_034.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 664
+    },
+    {
+      "index": 35,
+      "file": "assets/audio/sfx/swav_035.wav",
+      "encoding": 2,
+      "sample_rate": 11079,
+      "samples": 4136
+    },
+    {
+      "index": 36,
+      "file": "assets/audio/sfx/swav_036.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 7296
+    },
+    {
+      "index": 37,
+      "file": "assets/audio/sfx/swav_037.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2176
+    },
+    {
+      "index": 38,
+      "file": "assets/audio/sfx/swav_038.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 1952
+    },
+    {
+      "index": 39,
+      "file": "assets/audio/sfx/swav_039.wav",
+      "encoding": 2,
+      "sample_rate": 22112,
+      "samples": 2760
+    },
+    {
+      "index": 40,
+      "file": "assets/audio/sfx/swav_040.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3336
+    },
+    {
+      "index": 41,
+      "file": "assets/audio/sfx/swav_041.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2592
+    },
+    {
+      "index": 42,
+      "file": "assets/audio/sfx/swav_042.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3920
+    },
+    {
+      "index": 43,
+      "file": "assets/audio/sfx/swav_043.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 5328
+    },
+    {
+      "index": 44,
+      "file": "assets/audio/sfx/swav_044.wav",
+      "encoding": 2,
+      "sample_rate": 22112,
+      "samples": 3688
+    },
+    {
+      "index": 45,
+      "file": "assets/audio/sfx/swav_045.wav",
+      "encoding": 2,
+      "sample_rate": 22193,
+      "samples": 3712
+    },
+    {
+      "index": 46,
+      "file": "assets/audio/sfx/swav_046.wav",
+      "encoding": 2,
+      "sample_rate": 22115,
+      "samples": 3696
+    },
+    {
+      "index": 47,
+      "file": "assets/audio/sfx/swav_047.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 8808
+    },
+    {
+      "index": 48,
+      "file": "assets/audio/sfx/swav_048.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 5520
+    },
+    {
+      "index": 49,
+      "file": "assets/audio/sfx/swav_049.wav",
+      "encoding": 2,
+      "sample_rate": 16091,
+      "samples": 7616
+    },
+    {
+      "index": 50,
+      "file": "assets/audio/sfx/swav_050.wav",
+      "encoding": 2,
+      "sample_rate": 22200,
+      "samples": 4928
+    },
+    {
+      "index": 51,
+      "file": "assets/audio/sfx/swav_051.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4976
+    },
+    {
+      "index": 52,
+      "file": "assets/audio/sfx/swav_052.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2216
+    },
+    {
+      "index": 53,
+      "file": "assets/audio/sfx/swav_053.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3704
+    },
+    {
+      "index": 54,
+      "file": "assets/audio/sfx/swav_054.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3104
+    },
+    {
+      "index": 55,
+      "file": "assets/audio/sfx/swav_055.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3496
+    },
+    {
+      "index": 56,
+      "file": "assets/audio/sfx/swav_056.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 1224
+    },
+    {
+      "index": 57,
+      "file": "assets/audio/sfx/swav_057.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3320
+    },
+    {
+      "index": 58,
+      "file": "assets/audio/sfx/swav_058.wav",
+      "encoding": 2,
+      "sample_rate": 22084,
+      "samples": 14552
+    },
+    {
+      "index": 59,
+      "file": "assets/audio/sfx/swav_059.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4952
+    },
+    {
+      "index": 60,
+      "file": "assets/audio/sfx/swav_060.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 5240
+    },
+    {
+      "index": 61,
+      "file": "assets/audio/sfx/swav_061.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 9600
+    },
+    {
+      "index": 62,
+      "file": "assets/audio/sfx/swav_062.wav",
+      "encoding": 2,
+      "sample_rate": 22085,
+      "samples": 13976
+    },
+    {
+      "index": 63,
+      "file": "assets/audio/sfx/swav_063.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 3744
+    },
+    {
+      "index": 64,
+      "file": "assets/audio/sfx/swav_064.wav",
+      "encoding": 2,
+      "sample_rate": 22079,
+      "samples": 11696
+    },
+    {
+      "index": 65,
+      "file": "assets/audio/sfx/swav_065.wav",
+      "encoding": 2,
+      "sample_rate": 22113,
+      "samples": 5696
+    },
+    {
+      "index": 66,
+      "file": "assets/audio/sfx/swav_066.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 5168
+    },
+    {
+      "index": 67,
+      "file": "assets/audio/sfx/swav_067.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 1592
+    },
+    {
+      "index": 68,
+      "file": "assets/audio/sfx/swav_068.wav",
+      "encoding": 2,
+      "sample_rate": 22148,
+      "samples": 5320
+    },
+    {
+      "index": 69,
+      "file": "assets/audio/sfx/swav_069.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 8608
+    },
+    {
+      "index": 70,
+      "file": "assets/audio/sfx/swav_070.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 7312
+    },
+    {
+      "index": 71,
+      "file": "assets/audio/sfx/swav_071.wav",
+      "encoding": 2,
+      "sample_rate": 22179,
+      "samples": 3592
+    },
+    {
+      "index": 72,
+      "file": "assets/audio/sfx/swav_072.wav",
+      "encoding": 2,
+      "sample_rate": 22130,
+      "samples": 6264
+    },
+    {
+      "index": 73,
+      "file": "assets/audio/sfx/swav_073.wav",
+      "encoding": 2,
+      "sample_rate": 22104,
+      "samples": 5624
+    },
+    {
+      "index": 74,
+      "file": "assets/audio/sfx/swav_074.wav",
+      "encoding": 2,
+      "sample_rate": 22077,
+      "samples": 13248
+    },
+    {
+      "index": 75,
+      "file": "assets/audio/sfx/swav_075.wav",
+      "encoding": 2,
+      "sample_rate": 22177,
+      "samples": 5376
+    },
+    {
+      "index": 76,
+      "file": "assets/audio/sfx/swav_076.wav",
+      "encoding": 2,
+      "sample_rate": 22077,
+      "samples": 13272
+    },
+    {
+      "index": 77,
+      "file": "assets/audio/sfx/swav_077.wav",
+      "encoding": 2,
+      "sample_rate": 22070,
+      "samples": 4856
+    },
+    {
+      "index": 78,
+      "file": "assets/audio/sfx/swav_078.wav",
+      "encoding": 2,
+      "sample_rate": 22077,
+      "samples": 13272
+    },
+    {
+      "index": 79,
+      "file": "assets/audio/sfx/swav_079.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 944
+    },
+    {
+      "index": 80,
+      "file": "assets/audio/sfx/swav_080.wav",
+      "encoding": 2,
+      "sample_rate": 22159,
+      "samples": 4288
+    },
+    {
+      "index": 81,
+      "file": "assets/audio/sfx/swav_081.wav",
+      "encoding": 2,
+      "sample_rate": 23100,
+      "samples": 5680
+    },
+    {
+      "index": 82,
+      "file": "assets/audio/sfx/swav_082.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2232
+    },
+    {
+      "index": 83,
+      "file": "assets/audio/sfx/swav_083.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2224
+    },
+    {
+      "index": 84,
+      "file": "assets/audio/sfx/swav_084.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2224
+    },
+    {
+      "index": 85,
+      "file": "assets/audio/sfx/swav_085.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 1936
+    },
+    {
+      "index": 86,
+      "file": "assets/audio/sfx/swav_086.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 2216
+    },
+    {
+      "index": 87,
+      "file": "assets/audio/sfx/swav_087.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 1200
+    },
+    {
+      "index": 88,
+      "file": "assets/audio/sfx/swav_088.wav",
+      "encoding": 2,
+      "sample_rate": 22213,
+      "samples": 3480
+    },
+    {
+      "index": 89,
+      "file": "assets/audio/sfx/swav_089.wav",
+      "encoding": 2,
+      "sample_rate": 16071,
+      "samples": 5576
+    },
+    {
+      "index": 90,
+      "file": "assets/audio/sfx/swav_090.wav",
+      "encoding": 2,
+      "sample_rate": 16149,
+      "samples": 4184
+    },
+    {
+      "index": 91,
+      "file": "assets/audio/sfx/swav_091.wav",
+      "encoding": 2,
+      "sample_rate": 16732,
+      "samples": 4360
+    },
+    {
+      "index": 92,
+      "file": "assets/audio/sfx/swav_092.wav",
+      "encoding": 2,
+      "sample_rate": 16246,
+      "samples": 2160
+    },
+    {
+      "index": 93,
+      "file": "assets/audio/sfx/swav_093.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4400
+    },
+    {
+      "index": 94,
+      "file": "assets/audio/sfx/swav_094.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 7976
+    },
+    {
+      "index": 95,
+      "file": "assets/audio/sfx/swav_095.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 7816
+    },
+    {
+      "index": 96,
+      "file": "assets/audio/sfx/swav_096.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4016
+    },
+    {
+      "index": 97,
+      "file": "assets/audio/sfx/swav_097.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4296
+    },
+    {
+      "index": 98,
+      "file": "assets/audio/sfx/swav_098.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 1344
+    },
+    {
+      "index": 99,
+      "file": "assets/audio/sfx/swav_099.wav",
+      "encoding": 2,
+      "sample_rate": 16262,
+      "samples": 3648
+    },
+    {
+      "index": 100,
+      "file": "assets/audio/sfx/swav_100.wav",
+      "encoding": 2,
+      "sample_rate": 22082,
+      "samples": 7080
+    },
+    {
+      "index": 101,
+      "file": "assets/audio/sfx/swav_101.wav",
+      "encoding": 2,
+      "sample_rate": 16065,
+      "samples": 4088
+    },
+    {
+      "index": 102,
+      "file": "assets/audio/sfx/swav_102.wav",
+      "encoding": 2,
+      "sample_rate": 22508,
+      "samples": 5272
+    },
+    {
+      "index": 103,
+      "file": "assets/audio/sfx/swav_103.wav",
+      "encoding": 2,
+      "sample_rate": 22054,
+      "samples": 30496
+    },
+    {
+      "index": 104,
+      "file": "assets/audio/sfx/swav_104.wav",
+      "encoding": 2,
+      "sample_rate": 22052,
+      "samples": 20096
+    },
+    {
+      "index": 105,
+      "file": "assets/audio/sfx/swav_105.wav",
+      "encoding": 2,
+      "sample_rate": 22057,
+      "samples": 19000
+    },
+    {
+      "index": 106,
+      "file": "assets/audio/sfx/swav_106.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 10320
+    },
+    {
+      "index": 107,
+      "file": "assets/audio/sfx/swav_107.wav",
+      "encoding": 2,
+      "sample_rate": 22053,
+      "samples": 12832
+    },
+    {
+      "index": 108,
+      "file": "assets/audio/sfx/swav_108.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 7520
+    },
+    {
+      "index": 109,
+      "file": "assets/audio/sfx/swav_109.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 9744
+    },
+    {
+      "index": 110,
+      "file": "assets/audio/sfx/swav_110.wav",
+      "encoding": 2,
+      "sample_rate": 22963,
+      "samples": 3640
+    },
+    {
+      "index": 111,
+      "file": "assets/audio/sfx/swav_111.wav",
+      "encoding": 2,
+      "sample_rate": 22213,
+      "samples": 5720
+    },
+    {
+      "index": 112,
+      "file": "assets/audio/sfx/swav_112.wav",
+      "encoding": 2,
+      "sample_rate": 22159,
+      "samples": 6088
+    },
+    {
+      "index": 113,
+      "file": "assets/audio/sfx/swav_113.wav",
+      "encoding": 2,
+      "sample_rate": 22963,
+      "samples": 2448
+    },
+    {
+      "index": 114,
+      "file": "assets/audio/sfx/swav_114.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4928
+    },
+    {
+      "index": 115,
+      "file": "assets/audio/sfx/swav_115.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 4800
+    },
+    {
+      "index": 116,
+      "file": "assets/audio/sfx/swav_116.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 6224
+    },
+    {
+      "index": 117,
+      "file": "assets/audio/sfx/swav_117.wav",
+      "encoding": 2,
+      "sample_rate": 22070,
+      "samples": 10264
+    },
+    {
+      "index": 118,
+      "file": "assets/audio/sfx/swav_118.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 4160
+    },
+    {
+      "index": 119,
+      "file": "assets/audio/sfx/swav_119.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 3432
+    },
+    {
+      "index": 120,
+      "file": "assets/audio/sfx/swav_120.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 5376
+    },
+    {
+      "index": 121,
+      "file": "assets/audio/sfx/swav_121.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 4608
+    },
+    {
+      "index": 122,
+      "file": "assets/audio/sfx/swav_122.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 6544
+    },
+    {
+      "index": 123,
+      "file": "assets/audio/sfx/swav_123.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 7120
+    },
+    {
+      "index": 124,
+      "file": "assets/audio/sfx/swav_124.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 5760
+    },
+    {
+      "index": 125,
+      "file": "assets/audio/sfx/swav_125.wav",
+      "encoding": 2,
+      "sample_rate": 44100,
+      "samples": 6080
+    },
+    {
+      "index": 126,
+      "file": "assets/audio/sfx/swav_126.wav",
+      "encoding": 2,
+      "sample_rate": 22050,
+      "samples": 23104
+    }
+  ]
+}

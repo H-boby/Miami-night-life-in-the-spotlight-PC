@@ -5,7 +5,7 @@ A native C++17 / SDL2 Windows 10/11 x64 port of *Miami Nights: Life in the Spotl
 ## Project Structure
 
 - `tools/extract_assets.py` — Extracts NitroFS files, 5-language string tables (`3.bar`), audio (`shutter_sound_32730.wav`, `MIAMI_NIGHTS_DSI.sdat`, `MIAMI_NIGHTS_DSI.sadl`), and `.bar` sub-entries from the original `.nds` ROM.
-- `assets/` — Extracted game text (`assets/text/strings_{en,fr,es,de,it}.json`), audio (`assets/audio/`), and raw `.bar` binaries (`assets/raw_bar/`).
+- `assets/` — Recovered game text, decoded room/catalog data, palettes, sprite atlases, music, and sound effects.
 - `src/engine/` — Cross-platform SDL2 backend (`PlatformSDL`), configuration (`Config.hpp`), JSON parser (`JsonLite.hpp`), and 3-slot save/load (`SaveSystem`).
 - `src/game/` — Core gameplay simulation (`GameData`, `GameState`): character creation, 16 Miami locations, interactive objects, NPCs & social actions, needs/stats, and story missions.
 - `tests/test_engine.cpp` — Automated C++17 core subsystem test suite.
@@ -34,4 +34,4 @@ cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-The executable `MiamiNightsPC.exe`, `SDL2.dll`, and the `assets/` folder will be placed in `build/Release/`.
+The executable `MiamiNights.exe`, `SDL2.dll` (when available from the SDL2 package), and the `assets/` folder will be placed in `build/Release/`.

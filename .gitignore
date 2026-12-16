@@ -1,0 +1,11 @@
+build/
+build-local/
+build_win64/
+build_test_saves/
+dist/
+saves/
+artifacts/
+user_uploaded_files/
+*.user
+*.suo
+.vs/

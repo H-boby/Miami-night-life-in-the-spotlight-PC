@@ -99,7 +99,7 @@ jobs:
           Copy-Item "assets" (Join-Path $gameStage "assets") -Recurse
           if (Test-Path "README.md") { Copy-Item "README.md" (Join-Path $gameStage "README.md") }
 
-          $requiredSource = @("src", "tests", "tools", "assets", "CMakeLists.txt", "README.md", "build_windows.ps1")
+          $requiredSource = @("src", "tests", "tools", "assets", "CMakeLists.txt", "README.md", "build_windows.ps1", "build_local.sh")
           $missingSource = @($requiredSource | Where-Object { -not (Test-Path $_) })
           if ($missingSource.Count -gt 0) {
             throw "Cannot create complete source archive; missing: $($missingSource -join ', ')."
@@ -107,7 +107,8 @@ jobs:
           foreach ($item in @("src", "tests", "tools", "assets", ".github")) {
             if (Test-Path $item) { Copy-Item $item $sourceStage -Recurse -Force }
           }
-          Copy-Item @("CMakeLists.txt", "README.md", "build_windows.ps1") $sourceStage
+          Copy-Item @("CMakeLists.txt", "README.md", "build_windows.ps1", "build_local.sh") $sourceStage
+          if (Test-Path ".gitignore") { Copy-Item ".gitignore" $sourceStage }
           if (Test-Path "LICENSE") { Copy-Item "LICENSE" $sourceStage }
 
           @"

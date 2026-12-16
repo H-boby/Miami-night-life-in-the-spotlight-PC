@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "name": "SEQ_APARTMENT_LOOP",
+    "bank_id": 11,
+    "events": 369,
+    "file": "assets/audio/music/SEQ_APARTMENT_LOOP.wav"
+  },
+  {
+    "index": 1,
+    "name": "SEQ_AUTOMATICS_PARTY_LOOP",
+    "bank_id": 0,
+    "events": 1165,
+    "file": "assets/audio/music/SEQ_AUTOMATICS_PARTY_LOOP.wav"
+  },
+  {
+    "index": 2,
+    "name": "SEQ_STREETS",
+    "bank_id": 1,
+    "events": 730,
+    "file": "assets/audio/music/SEQ_STREETS.wav"
+  },
+  {
+    "index": 3,
+    "name": "SEQ_BEACH",
+    "bank_id": 2,
+    "events": 1142,
+    "file": "assets/audio/music/SEQ_BEACH.wav"
+  },
+  {
+    "index": 4,
+    "name": "SEQ_LIBRARY",
+    "bank_id": 3,
+    "events": 653,
+    "file": "assets/audio/music/SEQ_LIBRARY.wav"
+  },
+  {
+    "index": 5,
+    "name": "SEQ_MANSION",
+    "bank_id": 4,
+    "events": 761,
+    "file": "assets/audio/music/SEQ_MANSION.wav"
+  },
+  {
+    "index": 6,
+    "name": "SEQ_MUSEUM",
+    "bank_id": 5,
+    "events": 575,
+    "file": "assets/audio/music/SEQ_MUSEUM.wav"
+  },
+  {
+    "index": 7,
+    "name": "SEQ_POLICE_LOOP",
+    "bank_id": 6,
+    "events": 904,
+    "file": "assets/audio/music/SEQ_POLICE_LOOP.wav"
+  },
+  {
+    "index": 8,
+    "name": "SEQ_RESIDENCE_PARTY_LOOP",
+    "bank_id": 7,
+    "events": 1415,
+    "file": "assets/audio/music/SEQ_RESIDENCE_PARTY_LOOP.wav"
+  },
+  {
+    "index": 9,
+    "name": "SEQ_RESTAURANT_LOOP",
+    "bank_id": 8,
+    "events": 350,
+    "file": "assets/audio/music/SEQ_RESTAURANT_LOOP.wav"
+  },
+  {
+    "index": 10,
+    "name": "SEQ_DELANO_LOOP",
+    "bank_id": 9,
+    "events": 1322,
+    "file": "assets/audio/music/SEQ_DELANO_LOOP.wav"
+  },
+  {
+    "index": 11,
+    "name": "SEQ_DELANO_BALCONY_LOOP",
+    "bank_id": 10,
+    "events": 864,
+    "file": "assets/audio/music/SEQ_DELANO_BALCONY_LOOP.wav"
+  },
+  {
+    "index": 12,
+    "name": "SEQ_ROOM_LOOP",
+    "bank_id": 12,
+    "events": 627,
+    "file": "assets/audio/music/SEQ_ROOM_LOOP.wav"
+  },
+  {
+    "index": 13,
+    "name": "SEQ_MANSION_ALTERNATE_LOOP",
+    "bank_id": 13,
+    "events": 1199,
+    "file": "assets/audio/music/SEQ_MANSION_ALTERNATE_LOOP.wav"
+  },
+  {
+    "index": 14,
+    "name": "SEQ_JAIL_LOOP",
+    "bank_id": 14,
+    "events": 466,
+    "file": "assets/audio/music/SEQ_JAIL_LOOP.wav"
+  },
+  {
+    "index": 15,
+    "name": "SEQ_SPLASHSCREEN",
+    "bank_id": 15,
+    "events": 904,
+    "file": "assets/audio/music/SEQ_SPLASHSCREEN.wav"
+  },
+  {
+    "index": 16,
+    "name": "SEQ_HOUSEFRONT_LOOP",
+    "bank_id": 16,
+    "events": 720,
+    "file": "assets/audio/music/SEQ_HOUSEFRONT_LOOP.wav"
+  },
+  {
+    "index": 17,
+    "name": "SEQ_ADDACTION_RADIO",
+    "bank_id": 17,
+    "events": 1268,
+    "file": "assets/audio/music/SEQ_ADDACTION_RADIO.wav"
+  }
+]
