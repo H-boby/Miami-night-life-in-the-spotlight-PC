@@ -14,7 +14,8 @@ permissions:
 jobs:
   build-windows-x64:
     name: Build and test (Windows x64)
-    runs-on: windows-latest
+    # Pin to the hosted image with Visual Studio 2022 Build Tools installed.
+    runs-on: windows-2022
     defaults:
       run:
         shell: pwsh
