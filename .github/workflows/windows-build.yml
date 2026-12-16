@@ -1,0 +1,147 @@
+name: Windows x64 Release Build
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["v*"]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows-x64:
+    name: Build and test (Windows x64)
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Verify project inputs
+        run: |
+          $required = @(
+            "CMakeLists.txt",
+            "src/main.cpp",
+            "tests/test_engine.cpp",
+            "assets"
+          )
+          $missing = @($required | Where-Object { -not (Test-Path $_) })
+          if ($missing.Count -gt 0) {
+            throw "Cannot build: required project inputs are missing: $($missing -join ', '). Restore the source archive before running this workflow."
+          }
+
+      - name: Install SDL2 (x64-windows)
+        run: |
+          $vcpkgRoot = $env:VCPKG_INSTALLATION_ROOT
+          if (-not $vcpkgRoot) { $vcpkgRoot = "C:\vcpkg" }
+          $vcpkgExe = Join-Path $vcpkgRoot "vcpkg.exe"
+          if (-not (Test-Path $vcpkgExe)) {
+            throw "vcpkg was not found at '$vcpkgExe'."
+          }
+          & $vcpkgExe install sdl2:x64-windows
+          if ($LASTEXITCODE -ne 0) { throw "vcpkg failed to install SDL2 (exit code $LASTEXITCODE)." }
+          $toolchain = Join-Path $vcpkgRoot "scripts\buildsystems\vcpkg.cmake"
+          if (-not (Test-Path $toolchain)) { throw "vcpkg CMake toolchain was not found: $toolchain" }
+          "VCPKG_ROOT_RESOLVED=$vcpkgRoot" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Configure CMake (Visual Studio 2022, x64)
+        run: >-
+          cmake -B build -S .
+          -G "Visual Studio 17 2022"
+          -A x64
+          -DCMAKE_TOOLCHAIN_FILE="$env:VCPKG_ROOT_RESOLVED/scripts/buildsystems/vcpkg.cmake"
+          -DVCPKG_TARGET_TRIPLET=x64-windows
+
+      - name: Build Release
+        run: cmake --build build --config Release --parallel
+
+      - name: Verify Release executable was generated
+        run: |
+          $candidates = @(
+            "build\Release\MiamiNights.exe",
+            "build\Release\MiamiNightsPC.exe"
+          )
+          $gameExe = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $gameExe) {
+            throw "Release build completed without producing MiamiNights.exe or MiamiNightsPC.exe in build\Release. Check the CMake target and build output."
+          }
+          "GAME_EXE=$gameExe" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Run automated tests
+        run: ctest --test-dir build -C Release --output-on-failure
+
+      - name: Package Windows x64 game and source
+        run: |
+          $dist = "dist"
+          $gameStage = Join-Path $dist "MiamiNights-Windows-x64"
+          $sourceStage = Join-Path $dist "MiamiNights-Source"
+          New-Item -ItemType Directory -Force -Path $gameStage, $sourceStage | Out-Null
+
+          Copy-Item $env:GAME_EXE (Join-Path $gameStage "MiamiNights.exe")
+
+          $dllCandidates = @(
+            "build\Release\SDL2.dll",
+            (Join-Path $env:VCPKG_ROOT_RESOLVED "installed\x64-windows\bin\SDL2.dll")
+          )
+          $sdlDll = $dllCandidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $sdlDll) {
+            throw "SDL2.dll was not found beside the executable or in the vcpkg x64-windows runtime directory."
+          }
+          Copy-Item $sdlDll (Join-Path $gameStage "SDL2.dll")
+
+          if (-not (Test-Path "assets")) { throw "Cannot package game: assets directory is missing." }
+          Copy-Item "assets" (Join-Path $gameStage "assets") -Recurse
+          if (Test-Path "README.md") { Copy-Item "README.md" (Join-Path $gameStage "README.md") }
+
+          $requiredSource = @("src", "tests", "tools", "assets", "CMakeLists.txt", "README.md", "build_windows.ps1")
+          $missingSource = @($requiredSource | Where-Object { -not (Test-Path $_) })
+          if ($missingSource.Count -gt 0) {
+            throw "Cannot create complete source archive; missing: $($missingSource -join ', ')."
+          }
+          foreach ($item in @("src", "tests", "tools", "assets", ".github")) {
+            if (Test-Path $item) { Copy-Item $item $sourceStage -Recurse -Force }
+          }
+          Copy-Item @("CMakeLists.txt", "README.md", "build_windows.ps1") $sourceStage
+          if (Test-Path "LICENSE") { Copy-Item "LICENSE" $sourceStage }
+
+          @"
+          Miami Nights: Life in the Spotlight — Windows x64
+
+          Extract the complete ZIP, then run MiamiNights.exe.
+          Keep SDL2.dll and the assets folder beside the executable.
+          "@ | Set-Content -Path (Join-Path $gameStage "README.txt") -Encoding utf8
+
+          New-Item -ItemType Directory -Force -Path $dist | Out-Null
+          Compress-Archive -Path (Join-Path $gameStage "*") -DestinationPath (Join-Path $dist "MiamiNights-Windows-x64.zip") -Force
+          Compress-Archive -Path (Join-Path $sourceStage "*") -DestinationPath (Join-Path $dist "MiamiNights-Source.zip") -Force
+
+          if (-not (Test-Path (Join-Path $dist "MiamiNights-Windows-x64.zip"))) { throw "Windows game ZIP was not created." }
+          if (-not (Test-Path (Join-Path $dist "MiamiNights-Source.zip"))) { throw "Source ZIP was not created." }
+
+      - name: Upload Windows x64 game artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MiamiNights-Windows-x64
+          path: dist/MiamiNights-Windows-x64.zip
+          if-no-files-found: error
+
+      - name: Upload source artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MiamiNights-Source
+          path: dist/MiamiNights-Source.zip
+          if-no-files-found: error
+
+      - name: Publish GitHub Release assets
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/MiamiNights-Windows-x64.zip
+            dist/MiamiNights-Source.zip
